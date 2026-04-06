@@ -1,0 +1,23 @@
+[
+  { "id": 1, "productName": "Office Chair", "category": "Furniture", "price": 120, "supplier": "ABC Traders", "image": "https://cdn.pixabay.com/photo/2014/08/05/10/31/waiting-room-410328_1280.jpg" },
+  { "id": 2, "productName": "Wooden Desk", "category": "Furniture", "price": 300, "supplier": "XYZ Furnitures", "image": "https://cdn.pixabay.com/photo/2016/11/29/03/53/furniture-1868585_1280.jpg" },
+  { "id": 3, "productName": "Laptop Dell", "category": "Electronics", "price": 55000, "supplier": "TechWorld", "image": "https://cdn.pixabay.com/photo/2015/01/21/14/14/apple-606761_1280.jpg" },
+  { "id": 4, "productName": "iPhone 13", "category": "Electronics", "price": 60000, "supplier": "MobileHub", "image": "https://cdn.pixabay.com/photo/2017/01/06/19/15/iphone-1957748_1280.jpg" },
+  { "id": 5, "productName": "Samsung TV", "category": "Electronics", "price": 40000, "supplier": "ElectroMart", "image": "https://cdn.pixabay.com/photo/2016/11/29/04/17/tv-1868750_1280.jpg" },
+  { "id": 6, "productName": "Notebook", "category": "Stationery", "price": 50, "supplier": "Stationery Shop", "image": "https://cdn.pixabay.com/photo/2017/02/01/22/02/notebook-2033516_1280.jpg" },
+  { "id": 7, "productName": "Pen Pack", "category": "Stationery", "price": 30, "supplier": "Stationery Shop", "image": "https://cdn.pixabay.com/photo/2016/03/27/21/16/pen-1284238_1280.jpg" },
+  { "id": 8, "productName": "Dining Table", "category": "Furniture", "price": 15000, "supplier": "Home Decor", "image": "https://cdn.pixabay.com/photo/2016/11/29/03/53/furniture-1868585_1280.jpg" },
+  { "id": 9, "productName": "Headphones", "category": "Electronics", "price": 2000, "supplier": "TechWorld", "image": "https://cdn.pixabay.com/photo/2016/11/29/03/53/headphones-1868612_1280.jpg" },
+  { "id": 10, "productName": "Backpack", "category": "Fashion", "price": 1200, "supplier": "FashionStore", "image": "https://cdn.pixabay.com/photo/2016/11/29/12/54/backpack-1868728_1280.jpg" },
+
+  { "id": 11, "productName": "Gaming Mouse", "category": "Electronics", "price": 1500, "supplier": "TechWorld", "image": "https://cdn.pixabay.com/photo/2017/08/06/22/01/mouse-2594110_1280.jpg" },
+  { "id": 12, "productName": "Mechanical Keyboard", "category": "Electronics", "price": 3500, "supplier": "TechWorld", "image": "https://cdn.pixabay.com/photo/2016/11/29/05/08/keyboard-1868079_1280.jpg" },
+  { "id": 13, "productName": "Study Lamp", "category": "Furniture", "price": 800, "supplier": "Home Decor", "image": "https://cdn.pixabay.com/photo/2016/11/29/09/32/lamp-1867275_1280.jpg" },
+  { "id": 14, "productName": "Bookshelf", "category": "Furniture", "price": 4500, "supplier": "XYZ Furnitures", "image": "https://cdn.pixabay.com/photo/2016/11/29/03/53/bookshelf-1868586_1280.jpg" },
+  { "id": 15, "productName": "Whiteboard", "category": "Stationery", "price": 1200, "supplier": "Stationery Shop", "image": "https://cdn.pixabay.com/photo/2016/11/29/03/53/whiteboard-1868587_1280.jpg" },
+  { "id": 16, "productName": "Markers Set", "category": "Stationery", "price": 200, "supplier": "Stationery Shop", "image": "https://cdn.pixabay.com/photo/2016/03/27/21/16/marker-1284237_1280.jpg" },
+  { "id": 17, "productName": "Men T-Shirt", "category": "Fashion", "price": 700, "supplier": "FashionStore", "image": "https://cdn.pixabay.com/photo/2016/03/27/21/16/tshirt-1284239_1280.jpg" },
+  { "id": 18, "productName": "Women Handbag", "category": "Fashion", "price": 2500, "supplier": "FashionStore", "image": "https://cdn.pixabay.com/photo/2016/11/29/12/54/handbag-1868729_1280.jpg" },
+  { "id": 19, "productName": "Smart Watch", "category": "Electronics", "price": 8000, "supplier": "MobileHub", "image": "https://cdn.pixabay.com/photo/2016/11/29/09/32/watch-1867276_1280.jpg" },
+  { "id": 20, "productName": "Bluetooth Speaker", "category": "Electronics", "price": 3000, "supplier": "ElectroMart", "image": "https://cdn.pixabay.com/photo/2016/11/29/03/53/speaker-1868588_1280.jpg" }
+]
